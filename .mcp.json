@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "dmops": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "dmops-mcp"],
+      "cwd": "e:\\dnd5e_campaign_manager"
+    }
+  }
+}
